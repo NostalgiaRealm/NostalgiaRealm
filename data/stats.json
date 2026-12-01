@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "youtube": {
     "subscribers": 156000,
     "videos": 2182,
@@ -7,13 +7,13 @@
     "source": "manual snapshot 2026-11-10"
   },
   "github": {
-    "repos": 15,
+    "repos": 16,
     "contributed": 10,
     "stars": 13,
-    "commits": 117,
+    "commits": 120,
     "followers": 1,
-    "loc_add": 49387436,
-    "loc_del": 26301646,
+    "loc_add": 59205873,
+    "loc_del": 26301651,
     "loc_by_repo": {
       "gimmie-sticker": [
         0,
@@ -74,6 +74,10 @@
       "kdenlive-cube3d": [
         6060,
         2
+      ],
+      "Autobahn-Raser-III": [
+        9818437,
+        5
       ]
     }
   }
