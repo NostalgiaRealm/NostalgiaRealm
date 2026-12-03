@@ -2,18 +2,18 @@
   "updated": "2026-12-03",
   "youtube": {
     "subscribers": 156000,
-    "videos": 2182,
-    "views": 108606311,
-    "source": "manual snapshot 2026-11-10"
+    "videos": 2188,
+    "views": 109048448,
+    "source": "YouTube Data API"
   },
   "github": {
-    "repos": 16,
+    "repos": 17,
     "contributed": 10,
     "stars": 13,
-    "commits": 120,
+    "commits": 122,
     "followers": 1,
-    "loc_add": 59205873,
-    "loc_del": 26301651,
+    "loc_add": 60379663,
+    "loc_del": 26301653,
     "loc_by_repo": {
       "gimmie-sticker": [
         0,
@@ -78,6 +78,10 @@
       "Autobahn-Raser-III": [
         9818437,
         5
+      ],
+      "Zoeken-naar-Robot-Spot": [
+        1173790,
+        2
       ]
     }
   }
