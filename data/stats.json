@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "youtube": {
     "subscribers": 156000,
-    "videos": 2188,
-    "views": 109048448,
+    "videos": 2189,
+    "views": 109063151,
     "source": "YouTube Data API"
   },
   "github": {
     "repos": 17,
-    "contributed": 10,
+    "contributed": 9,
     "stars": 13,
-    "commits": 122,
+    "commits": 131,
     "followers": 1,
-    "loc_add": 60379663,
-    "loc_del": 26301653,
+    "loc_add": 60385086,
+    "loc_del": 26301965,
     "loc_by_repo": {
       "gimmie-sticker": [
         0,
@@ -36,8 +36,8 @@
         1328
       ],
       "RedCat-Spookkasteel": [
-        265743,
-        13500517
+        265768,
+        13500524
       ],
       "d7vk": [
         2321,
@@ -52,8 +52,8 @@
         12772730
       ],
       "A2-Racer-4": [
-        5000903,
-        4699
+        5000955,
+        4716
       ],
       "RedCat-Spookkasteel-DS": [
         4858,
@@ -68,20 +68,20 @@
         1
       ],
       "Maisys-Playhouse": [
-        13329049,
-        120
+        13329081,
+        134
       ],
       "kdenlive-cube3d": [
-        6060,
-        2
+        6076,
+        12
       ],
       "Autobahn-Raser-III": [
-        9818437,
-        5
+        9818481,
+        11
       ],
       "Zoeken-naar-Robot-Spot": [
-        1173790,
-        2
+        1179044,
+        260
       ]
     }
   }
