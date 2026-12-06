@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "youtube": {
     "subscribers": 156000,
     "videos": 2189,
-    "views": 109082601,
+    "views": 109102742,
     "source": "YouTube Data API"
   },
   "github": {
     "repos": 18,
     "contributed": 9,
-    "stars": 13,
-    "commits": 134,
+    "stars": 14,
+    "commits": 135,
     "followers": 1,
-    "loc_add": 77484982,
+    "loc_add": 77484985,
     "loc_del": 26302083,
     "loc_by_repo": {
       "gimmie-sticker": [
@@ -80,7 +80,7 @@
         11
       ],
       "Zoeken-naar-Robot-Spot": [
-        1179044,
+        1179047,
         260
       ],
       "Barbie-Paardrijclub": [
