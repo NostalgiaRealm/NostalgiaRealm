@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "youtube": {
     "subscribers": 156000,
     "videos": 2189,
-    "views": 109120742,
+    "views": 109137493,
     "source": "YouTube Data API"
   },
   "github": {
-    "repos": 19,
-    "contributed": 9,
+    "repos": 21,
+    "contributed": 11,
     "stars": 14,
     "commits": 135,
     "followers": 1,
@@ -88,6 +88,14 @@
         118
       ],
       "caffeinated": [
+        0,
+        0
+      ],
+      "cinnamon": [
+        0,
+        0
+      ],
+      "cinnamon-session": [
         0,
         0
       ]
