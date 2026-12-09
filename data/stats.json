@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "youtube": {
     "subscribers": 156000,
     "videos": 2189,
-    "views": 109137493,
+    "views": 109152807,
     "source": "YouTube Data API"
   },
   "github": {
-    "repos": 21,
+    "repos": 24,
     "contributed": 11,
     "stars": 14,
-    "commits": 135,
+    "commits": 195,
     "followers": 1,
-    "loc_add": 77484985,
-    "loc_del": 26302083,
+    "loc_add": 187380852,
+    "loc_del": 37481810,
     "loc_by_repo": {
       "gimmie-sticker": [
         0,
@@ -43,9 +43,9 @@
         2321,
         191
       ],
-      "DG_Decompile": [
-        15130368,
-        0
+      "dgVoodoo-Linux-Fix": [
+        26288556,
+        11129410
       ],
       "RedCat-SuperKarts": [
         15612620,
@@ -98,6 +98,18 @@
       "cinnamon-session": [
         0,
         0
+      ],
+      "Bookworm-Dutch": [
+        456852,
+        47359
+      ],
+      "KAO-the-Kangaroo": [
+        98103814,
+        2159
+      ],
+      "Alex-Builds-His-Farm": [
+        177013,
+        799
       ]
     }
   }
