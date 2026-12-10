@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "youtube": {
     "subscribers": 156000,
     "videos": 2189,
-    "views": 109152807,
+    "views": 109174896,
     "source": "YouTube Data API"
   },
   "github": {
     "repos": 24,
     "contributed": 11,
     "stars": 14,
-    "commits": 195,
+    "commits": 203,
     "followers": 1,
-    "loc_add": 187380852,
-    "loc_del": 37481810,
+    "loc_add": 187387504,
+    "loc_del": 37482100,
     "loc_by_repo": {
       "gimmie-sticker": [
         0,
@@ -68,8 +68,8 @@
         1
       ],
       "Maisys-Playhouse": [
-        13329081,
-        134
+        13329173,
+        144
       ],
       "kdenlive-cube3d": [
         6076,
@@ -80,12 +80,12 @@
         11
       ],
       "Zoeken-naar-Robot-Spot": [
-        1179047,
-        260
+        1179256,
+        305
       ],
       "Barbie-Paardrijclub": [
-        17099896,
-        118
+        17104945,
+        335
       ],
       "caffeinated": [
         0,
@@ -108,8 +108,8 @@
         2159
       ],
       "Alex-Builds-His-Farm": [
-        177013,
-        799
+        178315,
+        817
       ]
     }
   }
