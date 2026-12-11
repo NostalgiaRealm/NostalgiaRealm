@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "youtube": {
     "subscribers": 156000,
     "videos": 2189,
-    "views": 109174896,
+    "views": 109190365,
     "source": "YouTube Data API"
   },
   "github": {
-    "repos": 24,
+    "repos": 25,
     "contributed": 11,
-    "stars": 14,
-    "commits": 203,
+    "stars": 15,
+    "commits": 227,
     "followers": 1,
-    "loc_add": 187387504,
-    "loc_del": 37482100,
+    "loc_add": 190424709,
+    "loc_del": 37482410,
     "loc_by_repo": {
       "gimmie-sticker": [
         0,
@@ -36,7 +36,7 @@
         1328
       ],
       "RedCat-Spookkasteel": [
-        265768,
+        265807,
         13500524
       ],
       "d7vk": [
@@ -48,15 +48,15 @@
         11129410
       ],
       "RedCat-SuperKarts": [
-        15612620,
-        12772730
+        16301861,
+        12773035
       ],
       "A2-Racer-4": [
-        5000955,
+        5000977,
         4716
       ],
       "RedCat-Spookkasteel-DS": [
-        4858,
+        4881,
         0
       ],
       "notes-android": [
@@ -68,7 +68,7 @@
         1
       ],
       "Maisys-Playhouse": [
-        13329173,
+        13329207,
         144
       ],
       "kdenlive-cube3d": [
@@ -76,15 +76,15 @@
         12
       ],
       "Autobahn-Raser-III": [
-        9818481,
+        9818501,
         11
       ],
       "Zoeken-naar-Robot-Spot": [
-        1179256,
+        1179286,
         305
       ],
       "Barbie-Paardrijclub": [
-        17104945,
+        17104974,
         335
       ],
       "caffeinated": [
@@ -100,16 +100,20 @@
         0
       ],
       "Bookworm-Dutch": [
-        456852,
+        456879,
         47359
       ],
       "KAO-the-Kangaroo": [
-        98103814,
+        98103835,
         2159
       ],
       "Alex-Builds-His-Farm": [
-        178315,
-        817
+        178347,
+        819
+      ],
+      "RedCat-Kleuter-In-de-Supermarkt": [
+        2347687,
+        3
       ]
     }
   }
