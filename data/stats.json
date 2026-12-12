@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "youtube": {
     "subscribers": 156000,
     "videos": 2189,
-    "views": 109190365,
+    "views": 109206894,
     "source": "YouTube Data API"
   },
   "github": {
-    "repos": 25,
+    "repos": 26,
     "contributed": 11,
     "stars": 15,
-    "commits": 227,
+    "commits": 235,
     "followers": 1,
-    "loc_add": 190424709,
-    "loc_del": 37482410,
+    "loc_add": 193449284,
+    "loc_del": 37482928,
     "loc_by_repo": {
       "gimmie-sticker": [
         0,
@@ -84,8 +84,8 @@
         305
       ],
       "Barbie-Paardrijclub": [
-        17104974,
-        335
+        17109772,
+        443
       ],
       "caffeinated": [
         0,
@@ -114,6 +114,10 @@
       "RedCat-Kleuter-In-de-Supermarkt": [
         2347687,
         3
+      ],
+      "A2-Racer-III-Europa-Tour": [
+        3019777,
+        410
       ]
     }
   }
