@@ -16,12 +16,14 @@
     ["Hobbies.Hardware", "Repairing devices: Laptops, Phones, Desktops"],
     ["Hobbies.Media", "Archiving, Gaming, Video creation, Editing videos and pictures"]
   ],
-  "rebuilds_title": "Rebuilds",
+  "rebuilds_title": "Recomps",
   "rebuilds_note": "games.nostalgiarealm.com",
   "rebuilds": [
-    ["RedCat SuperKarts", "WebGL port, original assets"],
-    ["RedCat Spookkasteel", "Linux, Windows, Web & Nintendo DS"],
-    ["A2 Racer 4", "x86 recompiled to WebAssembly"]
+    ["RedCat SuperKarts", "rcskspel.dat x86 -> WebAssembly"],
+    ["RedCat Spookkasteel", "RcHcGame.dat x86 -> WebAssembly"],
+    ["KAO the Kangaroo", "kao.exe + rdx6f.dll x86 -> WebAssembly"],
+    ["A2 Racer 4", "spel.dat x86 -> WebAssembly"],
+    ["More", "A2 Racer III, Autobahn Raser III, Zoeken naar Robot Spot, RedCat Supermarkt, Alex Builds His Farm, Maisy's Playhouse"]
   ],
   "contact": [
     ["Website", "www.nostalgiarealm.com"],

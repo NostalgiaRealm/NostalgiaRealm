@@ -516,7 +516,7 @@ def render(profile, stats):
     lines.append(("kv", kv("Commits", [("num", f'{gh["commits"]:,}')], half)
                   + [("dim", " | ")] + kv("Followers", [("num", f'{gh["followers"]:,}')], W - half - 3), None))
     net = gh["loc_add"] - gh["loc_del"]
-    lines.append(("kv", kv("Lines of Code on GitHub", [
+    lines.append(("kv", kv("Lines of Code", [
         ("num", f"{net:,}"), ("val", " ( "), ("add", f'{gh["loc_add"]:,}++'), ("val", ", "),
         ("del", f'{gh["loc_del"]:,}--'), ("val", " )")], W), None))
 
