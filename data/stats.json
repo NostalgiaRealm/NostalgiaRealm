@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "youtube": {
     "subscribers": 156000,
     "videos": 2189,
-    "views": 109225063,
+    "views": 109242086,
     "source": "YouTube Data API"
   },
   "github": {
     "repos": 26,
     "contributed": 11,
     "stars": 15,
-    "commits": 274,
+    "commits": 296,
     "followers": 1,
-    "loc_add": 193468565,
-    "loc_del": 37484219,
+    "loc_add": 193475329,
+    "loc_del": 37484431,
     "loc_by_repo": {
       "gimmie-sticker": [
         0,
         0
       ],
       "A2-Racer-4-Fixes": [
-        29177,
-        21380
+        29431,
+        21392
       ],
       "Davitools": [
         0,
@@ -52,8 +52,8 @@
         12773035
       ],
       "A2-Racer-4": [
-        5000977,
-        4716
+        5001483,
+        4742
       ],
       "RedCat-Spookkasteel-DS": [
         4881,
@@ -76,16 +76,16 @@
         12
       ],
       "Autobahn-Raser-III": [
-        9818501,
-        11
+        9819068,
+        24
       ],
       "Zoeken-naar-Robot-Spot": [
         1179286,
         305
       ],
       "Barbie-Paardrijclub": [
-        17115363,
-        732
+        17119434,
+        743
       ],
       "caffeinated": [
         0,
@@ -104,8 +104,8 @@
         47720
       ],
       "KAO-the-Kangaroo": [
-        98105046,
-        2316
+        98106412,
+        2466
       ],
       "Alex-Builds-His-Farm": [
         182582,
