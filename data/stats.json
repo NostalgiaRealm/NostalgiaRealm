@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "youtube": {
-    "subscribers": 156000,
+    "subscribers": 157000,
     "videos": 2189,
-    "views": 109242086,
+    "views": 109259086,
     "source": "YouTube Data API"
   },
   "github": {
-    "repos": 26,
+    "repos": 30,
     "contributed": 11,
     "stars": 15,
-    "commits": 296,
-    "followers": 1,
-    "loc_add": 193475329,
-    "loc_del": 37484431,
+    "commits": 327,
+    "followers": 2,
+    "loc_add": 215637597,
+    "loc_del": 37489297,
     "loc_by_repo": {
       "gimmie-sticker": [
         0,
@@ -118,6 +118,22 @@
       "A2-Racer-III-Europa-Tour": [
         3021261,
         725
+      ],
+      "Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure": [
+        1739188,
+        167
+      ],
+      "Bear-in-the-Big-Blue-House-Bears-Imagine-That": [
+        3619888,
+        131
+      ],
+      "Leer-t-lekker-zelf": [
+        1414825,
+        4558
+      ],
+      "Lauras-Happy-Adventures": [
+        15388367,
+        10
       ]
     }
   }
