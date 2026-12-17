@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "youtube": {
     "subscribers": 157000,
     "videos": 2189,
-    "views": 109265626,
+    "views": 109280884,
     "source": "YouTube Data API"
   },
   "github": {
     "repos": 30,
     "contributed": 11,
     "stars": 15,
-    "commits": 349,
+    "commits": 388,
     "followers": 2,
-    "loc_add": 218171423,
-    "loc_del": 37490586,
+    "loc_add": 218173488,
+    "loc_del": 37491063,
     "loc_by_repo": {
       "gimmie-sticker": [
         0,
@@ -36,7 +36,7 @@
         1328
       ],
       "RedCat-Spookkasteel": [
-        265833,
+        265850,
         13500524
       ],
       "d7vk": [
@@ -48,15 +48,15 @@
         11129410
       ],
       "RedCat-SuperKarts": [
-        16301887,
+        16301913,
         12773035
       ],
       "A2-Racer-4": [
-        5002081,
-        4867
+        5002312,
+        4930
       ],
       "RedCat-Spookkasteel-DS": [
-        4891,
+        4893,
         0
       ],
       "notes-android": [
@@ -68,7 +68,7 @@
         9
       ],
       "Maisys-Playhouse": [
-        13329227,
+        13329256,
         144
       ],
       "kdenlive-cube3d": [
@@ -76,15 +76,15 @@
         12
       ],
       "Autobahn-Raser-III": [
-        9819094,
-        24
+        9819777,
+        140
       ],
       "Zoeken-naar-Robot-Spot": [
-        1179306,
-        305
+        1179344,
+        306
       ],
       "Barbie-Paardrijclub": [
-        17119454,
+        17119478,
         743
       ],
       "caffeinated": [
@@ -100,39 +100,39 @@
         0
       ],
       "Bookworm-Dutch": [
-        463465,
+        463483,
         47720
       ],
       "KAO-the-Kangaroo": [
-        98106438,
-        2466
+        98106466,
+        2467
       ],
       "Alex-Builds-His-Farm": [
-        182608,
+        182610,
         938
       ],
       "RedCat-Kleuter-In-de-Supermarkt": [
-        2347731,
+        2347733,
         6
       ],
       "A2-Racer-III-Europa-Tour": [
-        3021287,
-        725
+        3022169,
+        1018
       ],
       "Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure": [
-        1741239,
+        1741268,
         232
       ],
       "Bear-in-the-Big-Blue-House-Bears-Imagine-That": [
-        3622388,
+        3622422,
         297
       ],
       "Leer-t-lekker-zelf": [
-        1421420,
-        4782
+        1421432,
+        4785
       ],
       "Lauras-Happy-Adventures": [
-        17910181,
+        17910189,
         719
       ]
     }
