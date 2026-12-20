@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "youtube": {
     "subscribers": 157000,
     "videos": 2189,
-    "views": 109310818,
+    "views": 109325152,
     "source": "YouTube Data API"
   },
   "github": {
-    "repos": 30,
+    "repos": 31,
     "contributed": 11,
     "stars": 15,
-    "commits": 389,
+    "commits": 450,
     "followers": 2,
-    "loc_add": 218173494,
-    "loc_del": 37491067,
+    "loc_add": 220522785,
+    "loc_del": 37500891,
     "loc_by_repo": {
       "gimmie-sticker": [
         0,
@@ -128,12 +128,16 @@
         297
       ],
       "Leer-t-lekker-zelf": [
-        1421438,
-        4789
+        1422949,
+        4826
       ],
       "Lauras-Happy-Adventures": [
         17910189,
         719
+      ],
+      "My-Make-Believe": [
+        2347780,
+        9787
       ]
     }
   }
