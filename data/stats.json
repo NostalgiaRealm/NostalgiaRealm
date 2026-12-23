@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "youtube": {
     "subscribers": 157000,
     "videos": 2189,
-    "views": 109358898,
+    "views": 109373759,
     "source": "YouTube Data API"
   },
   "github": {
-    "repos": 34,
+    "repos": 35,
     "contributed": 11,
     "stars": 17,
-    "commits": 653,
+    "commits": 682,
     "followers": 3,
-    "loc_add": 233029476,
-    "loc_del": 37688093,
+    "loc_add": 250025170,
+    "loc_del": 50422258,
     "loc_by_repo": {
       "gimmie-sticker": [
         0,
@@ -44,12 +44,12 @@
         230
       ],
       "dgVoodoo-Linux-Fix": [
-        26288556,
-        11129410
+        39229843,
+        23862798
       ],
       "RedCat-SuperKarts": [
-        16386900,
-        12774374
+        16407249,
+        12774689
       ],
       "A2-Racer-4": [
         14967519,
@@ -124,8 +124,8 @@
         922
       ],
       "Bear-in-the-Big-Blue-House-Bears-Imagine-That": [
-        3626306,
-        389
+        3985178,
+        639
       ],
       "Leer-t-lekker-zelf": [
         1441380,
@@ -136,8 +136,8 @@
         1300
       ],
       "My-Make-Believe": [
-        2368664,
-        10147
+        2374384,
+        10158
       ],
       "Toy-Story-3-Voice-Volume": [
         6187,
@@ -148,8 +148,12 @@
         5
       ],
       "Game-Port-Prompts": [
-        1585,
-        23
+        1642,
+        33
+      ],
+      "RedCat-De-Snelle-Sommenrace": [
+        3669409,
+        191
       ]
     }
   }
