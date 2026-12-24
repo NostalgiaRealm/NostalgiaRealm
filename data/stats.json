@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "youtube": {
     "subscribers": 157000,
     "videos": 2189,
-    "views": 109373759,
+    "views": 109389397,
     "source": "YouTube Data API"
   },
   "github": {
     "repos": 35,
     "contributed": 11,
-    "stars": 17,
-    "commits": 682,
+    "stars": 19,
+    "commits": 704,
     "followers": 3,
-    "loc_add": 250025170,
-    "loc_del": 50422258,
+    "loc_add": 250065670,
+    "loc_del": 50423108,
     "loc_by_repo": {
       "gimmie-sticker": [
         0,
@@ -44,16 +44,16 @@
         230
       ],
       "dgVoodoo-Linux-Fix": [
-        39229843,
-        23862798
+        39230437,
+        23862805
       ],
       "RedCat-SuperKarts": [
         16407249,
         12774689
       ],
       "A2-Racer-4": [
-        14967519,
-        138405
+        14999640,
+        138485
       ],
       "RedCat-Spookkasteel-DS": [
         4906,
@@ -104,8 +104,8 @@
         48280
       ],
       "KAO-the-Kangaroo": [
-        98112075,
-        2848
+        98119860,
+        3611
       ],
       "Alex-Builds-His-Farm": [
         182631,
