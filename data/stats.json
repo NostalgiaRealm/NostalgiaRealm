@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "youtube": {
     "subscribers": 157000,
-    "videos": 2189,
-    "views": 109389397,
+    "videos": 2191,
+    "views": 109407036,
     "source": "YouTube Data API"
   },
   "github": {
     "repos": 35,
     "contributed": 11,
-    "stars": 19,
-    "commits": 704,
+    "stars": 20,
+    "commits": 730,
     "followers": 3,
-    "loc_add": 250065670,
-    "loc_del": 50423108,
+    "loc_add": 250087396,
+    "loc_del": 50423535,
     "loc_by_repo": {
       "gimmie-sticker": [
         0,
@@ -36,8 +36,8 @@
         1328
       ],
       "RedCat-Spookkasteel": [
-        272560,
-        13500816
+        273769,
+        13500906
       ],
       "d7vk": [
         2483,
@@ -48,8 +48,8 @@
         23862805
       ],
       "RedCat-SuperKarts": [
-        16407249,
-        12774689
+        16422854,
+        12774838
       ],
       "A2-Racer-4": [
         14999640,
@@ -68,8 +68,8 @@
         9
       ],
       "Maisys-Playhouse": [
-        13336428,
-        321
+        13336429,
+        322
       ],
       "kdenlive-cube3d": [
         6076,
@@ -104,8 +104,8 @@
         48280
       ],
       "KAO-the-Kangaroo": [
-        98119860,
-        3611
+        98120074,
+        3655
       ],
       "Alex-Builds-His-Farm": [
         182631,
@@ -148,12 +148,12 @@
         5
       ],
       "Game-Port-Prompts": [
-        1642,
-        33
+        2316,
+        55
       ],
       "RedCat-De-Snelle-Sommenrace": [
-        3669409,
-        191
+        3673432,
+        312
       ]
     }
   }
