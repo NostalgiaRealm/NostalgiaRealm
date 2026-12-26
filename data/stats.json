@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "youtube": {
     "subscribers": 157000,
     "videos": 2191,
-    "views": 109407036,
+    "views": 109421796,
     "source": "YouTube Data API"
   },
   "github": {
-    "repos": 35,
+    "repos": 37,
     "contributed": 11,
     "stars": 20,
-    "commits": 730,
-    "followers": 3,
-    "loc_add": 250087396,
-    "loc_del": 50423535,
+    "commits": 784,
+    "followers": 4,
+    "loc_add": 253681824,
+    "loc_del": 50431444,
     "loc_by_repo": {
       "gimmie-sticker": [
         0,
         0
       ],
       "A2-Racer-4-Fixes": [
-        29431,
-        21392
+        29529,
+        21397
       ],
       "Davitools": [
         0,
@@ -52,8 +52,8 @@
         12774838
       ],
       "A2-Racer-4": [
-        14999640,
-        138485
+        15064461,
+        138654
       ],
       "RedCat-Spookkasteel-DS": [
         4906,
@@ -116,8 +116,8 @@
         233
       ],
       "A2-Racer-III-Europa-Tour": [
-        3118447,
-        48713
+        3136325,
+        49218
       ],
       "Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure": [
         3056576,
@@ -148,12 +148,20 @@
         5
       ],
       "Game-Port-Prompts": [
-        2316,
-        55
+        2608,
+        103
       ],
       "RedCat-De-Snelle-Sommenrace": [
         3673432,
         312
+      ],
+      "Grote-Groene-Muizen-Kolder-Keuken": [
+        3200956,
+        2040
+      ],
+      "Grachten-Racer": [
+        310383,
+        5142
       ]
     }
   }
