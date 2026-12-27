@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "youtube": {
     "subscribers": 157000,
     "videos": 2191,
-    "views": 109421796,
+    "views": 109438572,
     "source": "YouTube Data API"
   },
   "github": {
-    "repos": 37,
+    "repos": 40,
     "contributed": 11,
     "stars": 20,
-    "commits": 784,
+    "commits": 890,
     "followers": 4,
-    "loc_add": 253681824,
-    "loc_del": 50431444,
+    "loc_add": 261547096,
+    "loc_del": 118255772,
     "loc_by_repo": {
       "gimmie-sticker": [
         0,
@@ -36,8 +36,8 @@
         1328
       ],
       "RedCat-Spookkasteel": [
-        273769,
-        13500906
+        273938,
+        13500951
       ],
       "d7vk": [
         2483,
@@ -48,12 +48,12 @@
         23862805
       ],
       "RedCat-SuperKarts": [
-        16422854,
-        12774838
+        16423090,
+        12774887
       ],
       "A2-Racer-4": [
-        15064461,
-        138654
+        15064807,
+        138772
       ],
       "RedCat-Spookkasteel-DS": [
         4906,
@@ -68,8 +68,8 @@
         9
       ],
       "Maisys-Playhouse": [
-        13336429,
-        322
+        13336587,
+        347
       ],
       "kdenlive-cube3d": [
         6076,
@@ -80,12 +80,12 @@
         142
       ],
       "Zoeken-naar-Robot-Spot": [
-        1186557,
-        399
+        1186773,
+        464
       ],
       "Barbie-Paardrijclub": [
-        17229183,
-        1803
+        17233924,
+        1868
       ],
       "caffeinated": [
         0,
@@ -100,68 +100,80 @@
         0
       ],
       "Bookworm-Dutch": [
-        1193713,
-        48280
+        1193971,
+        48313
       ],
       "KAO-the-Kangaroo": [
-        98120074,
-        3655
+        98120229,
+        67817548
       ],
       "Alex-Builds-His-Farm": [
-        182631,
-        941
+        184161,
+        1042
       ],
       "RedCat-Kleuter-In-de-Supermarkt": [
-        2354688,
-        233
+        2354999,
+        288
       ],
       "A2-Racer-III-Europa-Tour": [
-        3136325,
-        49218
+        3136696,
+        49330
       ],
       "Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure": [
-        3056576,
-        922
+        3056736,
+        955
       ],
       "Bear-in-the-Big-Blue-House-Bears-Imagine-That": [
-        3985178,
-        639
+        3985341,
+        670
       ],
       "Leer-t-lekker-zelf": [
         1441380,
         4947
       ],
       "Lauras-Happy-Adventures": [
-        18030458,
-        1300
+        18044648,
+        1364
       ],
       "My-Make-Believe": [
-        2374384,
-        10158
+        2374601,
+        10204
       ],
-      "Toy-Story-3-Voice-Volume": [
-        6187,
-        25
+      "Toy-Story-3-PC-Original-Fixes": [
+        6676,
+        46
       ],
       "Beach-King-Stunt-Racer": [
         21,
         5
       ],
       "Game-Port-Prompts": [
-        2608,
-        103
+        2656,
+        125
       ],
       "RedCat-De-Snelle-Sommenrace": [
-        3673432,
-        312
+        3674313,
+        341
       ],
       "Grote-Groene-Muizen-Kolder-Keuken": [
-        3200956,
-        2040
+        3201240,
+        2090
       ],
       "Grachten-Racer": [
-        310383,
-        5142
+        311037,
+        5212
+      ],
+      "RedCat-De-Razende-Rekenrace": [
+        78577,
+        358
+      ],
+      "Kloontjes-Ce-De-Rom": [
+        7091535,
+        2118
+      ],
+      "A2-Racer": [
+        669583,
+        6925
       ]
     }
   }
