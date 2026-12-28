@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "youtube": {
     "subscribers": 157000,
     "videos": 2191,
-    "views": 109438572,
+    "views": 109457553,
     "source": "YouTube Data API"
   },
   "github": {
     "repos": 40,
     "contributed": 11,
     "stars": 20,
-    "commits": 890,
+    "commits": 902,
     "followers": 4,
-    "loc_add": 261547096,
-    "loc_del": 118255772,
+    "loc_add": 261555988,
+    "loc_del": 118255928,
     "loc_by_repo": {
       "gimmie-sticker": [
         0,
@@ -84,8 +84,8 @@
         464
       ],
       "Barbie-Paardrijclub": [
-        17233924,
-        1868
+        17234411,
+        1874
       ],
       "caffeinated": [
         0,
@@ -100,16 +100,16 @@
         0
       ],
       "Bookworm-Dutch": [
-        1193971,
-        48313
+        1201587,
+        48314
       ],
       "KAO-the-Kangaroo": [
         98120229,
         67817548
       ],
       "Alex-Builds-His-Farm": [
-        184161,
-        1042
+        184169,
+        1043
       ],
       "RedCat-Kleuter-In-de-Supermarkt": [
         2354999,
@@ -120,16 +120,16 @@
         49330
       ],
       "Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure": [
-        3056736,
-        955
+        3056739,
+        956
       ],
       "Bear-in-the-Big-Blue-House-Bears-Imagine-That": [
-        3985341,
-        670
+        3985344,
+        671
       ],
       "Leer-t-lekker-zelf": [
-        1441380,
-        4947
+        1441571,
+        5012
       ],
       "Lauras-Happy-Adventures": [
         18044648,
@@ -148,20 +148,20 @@
         5
       ],
       "Game-Port-Prompts": [
-        2656,
-        125
+        2687,
+        139
       ],
       "RedCat-De-Snelle-Sommenrace": [
-        3674313,
-        341
+        3674418,
+        343
       ],
       "Grote-Groene-Muizen-Kolder-Keuken": [
         3201240,
         2090
       ],
       "Grachten-Racer": [
-        311037,
-        5212
+        311485,
+        5277
       ],
       "RedCat-De-Razende-Rekenrace": [
         78577,
