@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "youtube": {
     "subscribers": 157000,
     "videos": 2191,
-    "views": 109457553,
+    "views": 109471850,
     "source": "YouTube Data API"
   },
   "github": {
-    "repos": 40,
-    "contributed": 11,
+    "repos": 44,
+    "contributed": 12,
     "stars": 20,
-    "commits": 902,
-    "followers": 4,
-    "loc_add": 261555988,
-    "loc_del": 118255928,
+    "commits": 952,
+    "followers": 5,
+    "loc_add": 267602128,
+    "loc_del": 118361109,
     "loc_by_repo": {
       "gimmie-sticker": [
         0,
@@ -148,8 +148,8 @@
         5
       ],
       "Game-Port-Prompts": [
-        2687,
-        139
+        2735,
+        150
       ],
       "RedCat-De-Snelle-Sommenrace": [
         3674418,
@@ -174,6 +174,22 @@
       "A2-Racer": [
         669583,
         6925
+      ],
+      "A2-Racer-II": [
+        1152341,
+        91843
+      ],
+      "Action-Man-Jungle-Storm": [
+        350281,
+        4085
+      ],
+      "A2-Racer-World-Challenge": [
+        4543470,
+        9242
+      ],
+      "vakantieracer": [
+        0,
+        0
       ]
     }
   }
