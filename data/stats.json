@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "youtube": {
     "subscribers": 157000,
     "videos": 2191,
-    "views": 109471850,
+    "views": 109487597,
     "source": "YouTube Data API"
   },
   "github": {
     "repos": 44,
     "contributed": 12,
-    "stars": 20,
-    "commits": 952,
+    "stars": 21,
+    "commits": 962,
     "followers": 5,
-    "loc_add": 267602128,
-    "loc_del": 118361109,
+    "loc_add": 267602558,
+    "loc_del": 118361170,
     "loc_by_repo": {
       "gimmie-sticker": [
         0,
@@ -148,16 +148,16 @@
         5
       ],
       "Game-Port-Prompts": [
-        2735,
-        150
+        2859,
+        173
       ],
       "RedCat-De-Snelle-Sommenrace": [
         3674418,
         343
       ],
       "Grote-Groene-Muizen-Kolder-Keuken": [
-        3201240,
-        2090
+        3201546,
+        2128
       ],
       "Grachten-Racer": [
         311485,
