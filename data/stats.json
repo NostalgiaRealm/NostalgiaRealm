@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "youtube": {
     "subscribers": 157000,
-    "videos": 2191,
-    "views": 109487597,
+    "videos": 2192,
+    "views": 109503933,
     "source": "YouTube Data API"
   },
   "github": {
-    "repos": 44,
+    "repos": 49,
     "contributed": 12,
     "stars": 21,
-    "commits": 962,
+    "commits": 1172,
     "followers": 5,
-    "loc_add": 267602558,
-    "loc_del": 118361170,
+    "loc_add": 275918821,
+    "loc_del": 118365536,
     "loc_by_repo": {
       "gimmie-sticker": [
         0,
         0
       ],
       "A2-Racer-4-Fixes": [
-        29529,
-        21397
+        30380,
+        21467
       ],
       "Davitools": [
         0,
@@ -44,8 +44,8 @@
         230
       ],
       "dgVoodoo-Linux-Fix": [
-        39230437,
-        23862805
+        39243681,
+        23862837
       ],
       "RedCat-SuperKarts": [
         16423090,
@@ -112,8 +112,8 @@
         1043
       ],
       "RedCat-Kleuter-In-de-Supermarkt": [
-        2354999,
-        288
+        2356579,
+        1003
       ],
       "A2-Racer-III-Europa-Tour": [
         3136696,
@@ -140,16 +140,16 @@
         10204
       ],
       "Toy-Story-3-PC-Original-Fixes": [
-        6676,
-        46
+        7208,
+        71
       ],
       "Beach-King-Stunt-Racer": [
         21,
         5
       ],
       "Game-Port-Prompts": [
-        2859,
-        173
+        2877,
+        183
       ],
       "RedCat-De-Snelle-Sommenrace": [
         3674418,
@@ -190,6 +190,26 @@
       "vakantieracer": [
         0,
         0
+      ],
+      "Toy-Story-3-Complete-Edition-MSAA": [
+        698,
+        38
+      ],
+      "OetelCity": [
+        40570,
+        0
+      ],
+      "Nijntje-en-de-Dieren": [
+        1466358,
+        16
+      ],
+      "Nijntje-Speelt-met-Cijfers": [
+        933172,
+        169
+      ],
+      "Tweenies-Ready-to-Play": [
+        5859240,
+        3291
       ]
     }
   }
