@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "youtube": {
     "subscribers": 157000,
     "videos": 2192,
-    "views": 109503933,
+    "views": 109519793,
     "source": "YouTube Data API"
   },
   "github": {
-    "repos": 49,
+    "repos": 56,
     "contributed": 12,
-    "stars": 21,
-    "commits": 1172,
+    "stars": 22,
+    "commits": 1276,
     "followers": 5,
-    "loc_add": 275918821,
-    "loc_del": 118365536,
+    "loc_add": 279436148,
+    "loc_del": 118366310,
     "loc_by_repo": {
       "gimmie-sticker": [
         0,
         0
       ],
       "A2-Racer-4-Fixes": [
-        30380,
+        30390,
         21467
       ],
       "Davitools": [
@@ -52,8 +52,8 @@
         12774887
       ],
       "A2-Racer-4": [
-        15064807,
-        138772
+        15090524,
+        138822
       ],
       "RedCat-Spookkasteel-DS": [
         4906,
@@ -80,8 +80,8 @@
         142
       ],
       "Zoeken-naar-Robot-Spot": [
-        1186773,
-        464
+        1187744,
+        604
       ],
       "Barbie-Paardrijclub": [
         17234411,
@@ -148,8 +148,8 @@
         5
       ],
       "Game-Port-Prompts": [
-        2877,
-        183
+        2891,
+        191
       ],
       "RedCat-De-Snelle-Sommenrace": [
         3674418,
@@ -200,16 +200,44 @@
         0
       ],
       "Nijntje-en-de-Dieren": [
-        1466358,
-        16
+        1466642,
+        121
       ],
       "Nijntje-Speelt-met-Cijfers": [
-        933172,
-        169
+        933335,
+        185
       ],
       "Tweenies-Ready-to-Play": [
-        5859240,
-        3291
+        5859590,
+        3423
+      ],
+      "Nijntje-en-Opa-en-Oma": [
+        1103497,
+        114
+      ],
+      "Nijntje-en-het-Feest": [
+        398296,
+        23
+      ],
+      "Nijntje-Leert-Lezen": [
+        90384,
+        25
+      ],
+      "Nijntje-en-haar-Fiets": [
+        406666,
+        12
+      ],
+      "Nijntje-in-Zomer-en-Winter": [
+        380948,
+        53
+      ],
+      "Nijntje-en-de-School": [
+        1108505,
+        96
+      ],
+      "kdenlive-filmstrip": [
+        1522,
+        0
       ]
     }
   }
