@@ -1,27 +1,27 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "youtube": {
     "subscribers": 157000,
     "videos": 2192,
-    "views": 109519793,
+    "views": 109537714,
     "source": "YouTube Data API"
   },
   "github": {
     "repos": 56,
     "contributed": 12,
     "stars": 22,
-    "commits": 1276,
-    "followers": 5,
-    "loc_add": 279436148,
-    "loc_del": 118366310,
+    "commits": 1357,
+    "followers": 6,
+    "loc_add": 279584013,
+    "loc_del": 118372467,
     "loc_by_repo": {
       "gimmie-sticker": [
         0,
         0
       ],
       "A2-Racer-4-Fixes": [
-        30390,
-        21467
+        31618,
+        22148
       ],
       "Davitools": [
         0,
@@ -52,8 +52,8 @@
         12774887
       ],
       "A2-Racer-4": [
-        15090524,
-        138822
+        15098382,
+        138835
       ],
       "RedCat-Spookkasteel-DS": [
         4906,
@@ -104,8 +104,8 @@
         48314
       ],
       "KAO-the-Kangaroo": [
-        98120229,
-        67817548
+        98120779,
+        67817572
       ],
       "Alex-Builds-His-Farm": [
         184169,
@@ -120,8 +120,8 @@
         49330
       ],
       "Bear-in-the-Big-Blue-House-Bears-Sense-of-Adventure": [
-        3056739,
-        956
+        3057310,
+        1232
       ],
       "Bear-in-the-Big-Blue-House-Bears-Imagine-That": [
         3985344,
@@ -148,8 +148,8 @@
         5
       ],
       "Game-Port-Prompts": [
-        2891,
-        191
+        2901,
+        197
       ],
       "RedCat-De-Snelle-Sommenrace": [
         3674418,
@@ -180,16 +180,16 @@
         91843
       ],
       "Action-Man-Jungle-Storm": [
-        350281,
-        4085
+        350738,
+        4204
       ],
       "A2-Racer-World-Challenge": [
         4543470,
         9242
       ],
       "vakantieracer": [
-        0,
-        0
+        136926,
+        4937
       ],
       "Toy-Story-3-Complete-Edition-MSAA": [
         698,
@@ -212,8 +212,8 @@
         3423
       ],
       "Nijntje-en-Opa-en-Oma": [
-        1103497,
-        114
+        1103520,
+        118
       ],
       "Nijntje-en-het-Feest": [
         398296,
@@ -224,8 +224,8 @@
         25
       ],
       "Nijntje-en-haar-Fiets": [
-        406666,
-        12
+        406908,
+        109
       ],
       "Nijntje-in-Zomer-en-Winter": [
         380948,
